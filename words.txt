@@ -1,0 +1,4 @@
+Kocaeli, Konya, Van, Ankara, Konya, Sivas, Adana, Adana
+Istanbul, Izmir, Ankara, Bursa, Antalya, Gaziantep, Konya
+Eskisehir, Trabzon, Samsun, Adana, Mersin, Sivas, Diyarbakir
+Istanbul, Ankara, Izmir, Bursa, Trabzon, Kocaeli, Antalya
